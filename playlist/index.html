@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production Playlist — William Brittelle</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    main {
+      width: min(756px, 60%);
+      margin: 2em auto;
+    }
+
+    .playlist-intro {
+      margin: 0;
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    .playlist-entry h2 {
+      border-bottom: 1px solid var(--wb-gray);
+      margin: 0 0 10px 0;
+      padding-bottom: 5px;
+      font-size: 1.17em;
+      text-transform: uppercase;
+    }
+
+    .playlist-track {
+      margin: 0 0 6px 0;
+    }
+
+    .playlist-role {
+      margin: 0 0 10px 0;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .playlist-blurb {
+      margin: 0 0 14px 0;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    @keyframes reveal-color {
+      from {
+        filter: grayscale(100%);
+      }
+      to {
+        filter: grayscale(0%);
+      }
+    }
+
+    .playlist-entry iframe {
+      display: block;
+      width: 100%;
+      max-width: 702px;
+      height: 44px;
+      border: 1px solid black;
+      box-shadow: 3px 3px var(--wb-gray);
+      filter: grayscale(100%);
+      transition: filter 2s ease;
+    }
+
+    .playlist-entry:hover iframe,
+    .playlist-entry.in-view iframe,
+    .playlist-entry iframe:focus {
+      animation: reveal-color 4s ease forwards;
+    }
+
+    .playlist-footer-note {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    @media only screen and (max-width: 800px) {
+      main {
+        width: auto;
+        margin: 2em 15px;
+      }
+
+      .playlist-intro,
+      .playlist-role,
+      .playlist-blurb,
+      .playlist-footer-note {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="card">
+    <h3 class="logo"><a href="../">WILLIAM BRITTELLE</a></h3>
+    <strong><a href="../info">Info</a></strong>
+  </header>
+
+  <main>
+    <div class="card content">
+      <h3>SELECTED PRODUCTION PLAYLIST</h3>
+      <p class="playlist-intro">All records produced and mixed at Figureight in Brooklyn unless otherwise noted.</p>
+    </div>
+
+    <article class="card content playlist-entry">
+      <h2>Roomful of Teeth</h2>
+      <p class="playlist-track"><em>Rough Magic</em> &mdash; Psychedelics: II. I Am the Watchtower</p>
+      <p class="playlist-role">Composer, Producer; GRAMMY Winner; GRAMMY Nominee (Composition)</p>
+      <p class="playlist-blurb">GRAMMY-winning album tracked live at MASS MoCA, using a laser grid to achieve
+        near-perfect sonic isolation without headphones. Features performative Auto-Tune and other experimental
+        production tricks. Mixed at The Hive in Wisconsin.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=1075570610/size=small/bgcol=ffffff/linkcol=000000/track=2734341293/transparent=true/"
+        seamless><a href="https://roomfulofteeth.bandcamp.com/album/rough-magic">Rough Magic by Roomful of
+          Teeth</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Wye Oak</h2>
+      <p class="playlist-track"><em>Shriek: Variations</em> &mdash; Sick Talk (Variation)</p>
+      <p class="playlist-role">Producer, Arranger</p>
+      <p class="playlist-blurb">A series of orchestral reimaginings of songs from Wye Oak's <em>Shriek</em>,
+        commissioned by the Baltimore Symphony Orchestra and released by Merge Records to mark the album's tenth
+        anniversary.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=2788799660/size=small/bgcol=ffffff/linkcol=000000/track=3110919442/transparent=true/"
+        seamless><a href="https://wyeoak.bandcamp.com/album/shriek-variations">Shriek: Variations by Wye
+          Oak</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Spektral Quartet, Julia Holter &amp; Alex Temple</h2>
+      <p class="playlist-track"><em>Behind the Wallpaper</em> &mdash; Tiny Holes</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A remarkable work of transformation by Alex Temple, performed magically by Julia
+        Holter and the four-time GRAMMY-nominated Spektral Quartet. Tracked at Steve Albini's Electrical Audio in
+        Chicago (RIP Steve) and mixed at The Hive in Wisconsin.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=1200278994/size=small/bgcol=ffffff/linkcol=000000/track=1441484881/transparent=true/"
+        seamless><a href="https://newamsterdamrecords.bandcamp.com/album/behind-the-wallpaper">Behind the Wallpaper by
+          Spektral Quartet, Julia Holter, Alex Temple</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>William Brittelle</h2>
+      <p class="playlist-track"><em>Spiritual America</em> &mdash; Strange Asylum</p>
+      <p class="playlist-role">Composer, Producer</p>
+      <p class="playlist-blurb">From my last (ever) commercial release, <em>Spiritual America</em>, featuring Wye Oak
+        and mixed in its entirety at April Base in Wisconsin.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=3915892211/size=small/bgcol=ffffff/linkcol=000000/track=2783944874/transparent=true/"
+        loading="lazy" seamless><a href="https://williambrittelle.bandcamp.com/album/spiritual-america">Spiritual
+          America by William Brittelle</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Ted Hearne &amp; The Crossing</h2>
+      <p class="playlist-track"><em>Farming</em> &mdash; Country</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A GRAMMY-nominated hyperpop masterpiece from local lunatic Ted Hearne. The most
+        challenging project I've ever been a part of &mdash; I had to use every production trick in the book to fit in
+        all these amazing ideas (and invent some new ones).</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=3446247043/size=small/bgcol=ffffff/linkcol=000000/track=1131369869/transparent=true/"
+        loading="lazy" seamless><a href="https://deathbombarc.bandcamp.com/album/farming">Farming by Ted Hearne &amp;
+          The Crossing &amp; Donald Nally</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Dylan Mattingly</h2>
+      <p class="playlist-track"><em>The Wild Heart</em> &mdash; The Transmutation Notebooks: I. Ulysses Dances</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A combination of late-era Marvin Gaye and mid-era Minimalism. We used lots of tape and
+        vintage equipment to capture the radiant enthusiasm of the musicians. Named one of the best classical albums
+        of the year by <em>The New York Times</em>.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=527958123/size=small/bgcol=ffffff/linkcol=000000/track=3522325949/transparent=true/"
+        loading="lazy" seamless><a
+          href="https://dylanmattingly.bandcamp.com/album/contemporaneous-david-bloom-dylan-mattingly-the-wild-heart-complete">Contemporaneous,
+          David Bloom: &#39;Dylan Mattingly: The Wild Heart (Complete)&#39; by Dylan Mattingly</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Andrew Yee</h2>
+      <p class="playlist-track"><em>Trans Requiem</em> &mdash; Requiem (feat. Trinity Youth Chorus)</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">An epic and deeply moving GRAMMY-nominated requiem that takes full advantage of the
+        massive scope of Trinity Wall Street and its various powerhouse ensembles.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=2864355268/size=small/bgcol=ffffff/linkcol=000000/track=2882259264/transparent=true/"
+        loading="lazy" seamless><a href="https://andrewyee.bandcamp.com/album/trans-requiem">Trans Requiem by Andrew
+          Yee, NOVUS, Trinity Choir, Melissa Attebury</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Kaoru Watanabe</h2>
+      <p class="playlist-track"><em>The Arch</em> &mdash; Kazekaoru Gogatsu</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A stunning solo record weaving innovative compositional techniques and ambitious
+        production elements into traditional Japanese musical styles and instrumentation. Absolutely stellar playing
+        throughout.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=620101974/size=small/bgcol=ffffff/linkcol=000000/track=4281426272/transparent=true/"
+        loading="lazy" seamless><a href="https://kaorufue.bandcamp.com/album/the-arch">The Arch by Kaoru
+          Watanabe</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Erika Dohi</h2>
+      <p class="playlist-track"><em>Myth of Tomorrow</em> &mdash; 1111 / First Responders April 29, 2020</p>
+      <p class="playlist-role">Producer, Co-writer</p>
+      <p class="playlist-blurb">A product of the wonderful Forgotten Futures residency: we spent 21 exploratory days in
+        the studio building a sonic language, ultimately relying heavily on the old Fairlight CMI (Kate Bush, Peter
+        Gabriel), a pioneering digital sampler and the piece of equipment I'd be most likely to marry.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=628301299/size=small/bgcol=ffffff/linkcol=000000/track=3669898269/transparent=true/"
+        loading="lazy" seamless><a href="https://erikadohi.bandcamp.com/album/myth-of-tomorrow">Myth of Tomorrow by
+          ERIKA DOHI</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Cheryl Durongpisitkul</h2>
+      <p class="playlist-track"><em>I Still Miss You</em> &mdash; Time</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A devastatingly honest and raw record featuring my favorite new jazz artist, a truly
+        unique voice from down under. Again, we used a lot of tape and old-school outboard gear to pull the record
+        apart in spots.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=1413843970/size=small/bgcol=ffffff/linkcol=000000/track=727198008/transparent=true/"
+        loading="lazy" seamless><a href="https://cheryldurongpisitkul.bandcamp.com/album/i-still-miss-you">I Still
+          Miss You by Cheryl Durongpisitkul</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Gideon Broshy</h2>
+      <p class="playlist-track"><em>Nest</em> &mdash; String</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A ridiculously detailed and meticulously mixed record that combines miniaturist fervor
+        with minimalist tendencies.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=1478600663/size=small/bgcol=ffffff/linkcol=000000/track=625886292/transparent=true/"
+        loading="lazy" seamless><a href="https://gideonbroshy.bandcamp.com/album/nest">Nest by Gideon
+          Broshy</a></iframe>
+    </article>
+
+    <article class="card content playlist-entry">
+      <h2>Fugue State</h2>
+      <p class="playlist-track"><em>After Nothing Comes</em> &mdash; Warmer</p>
+      <p class="playlist-role">Producer</p>
+      <p class="playlist-blurb">A complete studio reimagining of an acoustic composition. Deconstruct, reconstruct,
+        repeat.</p>
+      <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=2489148147/size=small/bgcol=ffffff/linkcol=000000/track=781024413/transparent=true/"
+        loading="lazy" seamless><a href="https://fugue-state.bandcamp.com/album/after-nothing-comes">After Nothing
+          Comes by Fugue State</a></iframe>
+    </article>
+
+    <div class="card content">
+      <p class="playlist-footer-note"><em>If you enjoy this music, please consider supporting the artists directly by
+          purchasing their music on Bandcamp.</em></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Copyright &copy;<span id="year">2027</span> William Brittelle</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    if (window.matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle('in-view', entry.isIntersecting);
+        });
+      }, { rootMargin: '-35% 0px -35% 0px' });
+
+      document.querySelectorAll('.playlist-entry').forEach((el) => observer.observe(el));
+    }
+  </script>
+
+</body>
+
+</html>
