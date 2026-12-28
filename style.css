@@ -95,9 +95,17 @@ header {
   margin: 0 0 15px 0;
 }
 
+.playlist-link {
+  margin: 0 0 20px 0;
+  font-size: 12px;
+  font-style: italic;
+}
+
 footer {
   text-align: center;
   margin-bottom: 2em;
+  color: white;
+  text-shadow: 0 0 4px black;
 }
 
 h3 {
@@ -118,6 +126,9 @@ h4 {
     font-size: 13px;
   }
   .bio {
+    font-size: 11px;
+  }
+  .playlist-link {
     font-size: 11px;
   }
   main {
